@@ -7,5 +7,5 @@ extractor = ResumeExtractor({
     "skills": SkillsExtractor(),
 })
 framework = ResumeParserFramework(extractor)
-result = framework.parse_resume("example/resume_no_embedded_text.pdf")
+result = framework.parse_resume("example/resume.pdf")
 print(result.to_dict())

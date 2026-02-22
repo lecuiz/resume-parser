@@ -27,9 +27,15 @@ extractor = ResumeExtractor({
     "skills": SkillsExtractor(),
 })
 framework = ResumeParserFramework(extractor)
-result = framework.parse_resume("resume.pdf")
+result = framework.parse_resume("example/resume.pdf")
 print(result.to_dict())
 ```
+
+# Examples
+There are three example resumes under the ``example/`` directory: 
+- A simple word doc resume: ``example/resume.docx``
+- A pdf resume with embedded text: ``example/resume.pdf`` 
+- The same pdf resume without embedded text: ``example/resume_ocr.pdf`` 
 
 
 ## Sources
